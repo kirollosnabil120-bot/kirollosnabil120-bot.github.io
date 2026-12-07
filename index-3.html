@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Selected wireless communications, DSP and digital design projects by Kirollos Nabil.">
+<title>kirollos.nabil.portfolio</title>
+<style>
+:root{color-scheme:dark;--base:#10171e;--panel:#17222c;--line:#354754;--text:#f1f5f7;--muted:#bccbd5;--accent:#83e6d0}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--text);font:1rem/1.65 system-ui,sans-serif}a{color:var(--accent);text-underline-offset:.25em}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(100% - 2rem,68rem);margin-inline:auto}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1rem}nav div{display:flex;gap:1.25rem;flex-wrap:wrap}nav a{text-decoration:none}nav strong{letter-spacing:.04em}section{padding-block:clamp(2.5rem,7vw,5rem);border-bottom:1px solid var(--line)}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;align-items:center}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12}h1{font-size:clamp(3rem,8vw,6rem);letter-spacing:-.075em}h2{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.045em;margin-bottom:1.6rem}h3{font-size:1.35rem}p{color:var(--muted);margin-top:.7rem;max-width:59ch}.role{font-weight:700;color:var(--accent);margin:0 0 .7rem}.button{display:inline-block;margin-top:1.4rem;background:var(--accent);color:#102822;font-weight:750;padding:.65rem 1rem;border-radius:.45rem;text-decoration:none}.profile,.card{padding:clamp(1.25rem,4vw,2rem);background:var(--panel);border:1px solid var(--line);border-radius:.75rem}.profile{border-top:3px solid var(--accent)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}.featured{grid-column:1/-1;border-left:3px solid var(--accent)}.tags{margin-top:1rem;color:var(--accent);font-size:.875rem;font-weight:650}.skills{display:grid;grid-template-columns:1fr 1fr;gap:2rem}.skills h3+p{margin-bottom:1.25rem}footer{padding-block:1.5rem;color:var(--muted)}@media(max-width:650px){.hero,.grid,.skills{grid-template-columns:1fr}nav div{gap:.85rem}}
+.course-heading{margin-block:1.75rem 1rem}nav strong{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main navigation"><strong>kirollos.nabil.portfolio</strong><div><a href="#projects">Projects</a><a href="#skills">Skills &amp; training</a><a href="#contact">Contact</a></div></nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="name">
+<div><p class="role">Electronics &amp; Communications Engineering</p><h1 id="name">Kirollos Nabil</h1><p>I’m an engineering student at Ain Shams University interested in wireless communications and network infrastructure. My projects use MATLAB to study how signals are generated, transmitted, and recovered.</p><a class="button" href="#projects">Explore my projects</a></div>
+<aside class="profile"><h3>Education</h3><p>Ain Shams University<br>Faculty of Engineering</p><p>Electronics &amp; Communications Engineering<br>Expected graduation in 2027</p></aside>
+</section>
+<section id="projects"><h2>Selected projects</h2>
+<div class="grid">
+<article class="card featured"><h3>Cellular Network Planning Tool</h3>
+<p>Worked on a team project for ECE451s to build a MATLAB GUI for planning a 900 MHz cellular network with 340 duplex channels. The tool estimates frequency reuse, cell count and radius, traffic capacity, base-station transmit power, and received power over distance.</p>
+<p>We used Erlang B to model call blocking and the urban Hata model to estimate path loss. In the 100 km² reference scenario with 19 dB minimum SIR and 2% call blocking, 60° sectorization required 51 cells versus 119 for 120° and 124 for omnidirectional coverage.</p>
+<div class="tags">MATLAB GUI · Frequency reuse · Erlang B · Hata propagation</div></article>
+<article class="card"><h3>MATLAB Communications System Simulator</h3><p>Built an interactive GUI to visualize waveforms and constellation diagrams. Used Gram–Schmidt orthogonalization to construct signal-space bases and simulated 100,000 bits over an AWGN channel to compare NRZ and Manchester line coding.</p><p>Also modeled AM, FM, ASK, FSK, and PSK modulation and explored coherent reception for digital signals.</p><div class="tags">MATLAB · Digital modulation · BER analysis</div></article>
+<article class="card"><h3>DSP System Control Tool</h3><p>Developed a MATLAB application that lets users move poles and zeros to explore how their locations affect system stability.</p><div class="tags">MATLAB · DSP · Pole–zero analysis</div></article>
+<article class="card"><h3>Transistor-Level Digital Filter</h3><p>Designed and simulated a digital filter at the transistor level in Cadence and verified its behavior using Verilog.</p><div class="tags">Cadence · Verilog · Digital design</div></article>
+<article class="card"><h3>Traffic Light Controller</h3><p>Designed a finite-state machine with digital counters to time the traffic-light phases and synthesized the design in Vivado.</p><div class="tags">Vivado · Finite-state machines · Digital counters</div></article>
+</div></section>
+<section id="skills"><h2>Skills &amp; training</h2><div class="skills">
+<div><h3>Networks</h3><p>Routing and switching fundamentals, IPv4 and IPv6 subnetting, VLANs, ACLs, DHCP, DNS, Packet Tracer, and Windows Server administration.</p><h3>Simulation &amp; design</h3><p>MATLAB, C++, Cadence, Vivado, LTspice, and Multisim.</p></div>
+<div><h3>Huawei HCIA-5G Training</h3><p>Completed training on 5G fundamentals.</p></div>
+</div>
+<h3 class="course-heading">Coursework</h3>
+<div class="grid">
+<article class="card"><h3>CCNA Course</h3><p>IPv4 and IPv6 addressing and subnetting, VLANs and trunking, inter-VLAN routing, static routing and OSPF, ACLs, and network configuration and troubleshooting with Cisco Packet Tracer.</p></article>
+<article class="card"><h3>MCSA Course</h3><p>Windows Server administration, Active Directory Domain Services, domain users and groups, Group Policy, and DNS and DHCP services.</p></article>
+<article class="card"><h3>AZ-900 Course</h3><p>Microsoft Azure Fundamentals, including cloud service and deployment models, Azure compute, networking and storage, and core security, governance and cost concepts.</p></article>
+<article class="card"><h3>Linux Course</h3><p>Command-line navigation, file and directory operations, users and permissions, and basic system administration.</p></article>
+</div></section>
+<section id="contact"><h2>Contact</h2><p>I’m interested in internship opportunities in networking, telecommunications, and wireless engineering.</p><a class="button" href="https://www.linkedin.com/in/kirollos-nabil-a92463349/">Connect on LinkedIn</a></section>
+</main>
+<footer class="wrap">Kirollos Nabil · Engineering Portfolio</footer>
+</body>
+</html>
